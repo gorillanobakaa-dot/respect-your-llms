@@ -1,5 +1,16 @@
 # Respect Your LLMs: A Guide to Advanced Prompt Engineering
 
+<!-- WHO-THIS-IS-FOR: managed block, do not edit by hand -->
+
+**A plain-language guide to what a language model actually does, and how to ask it for things.**
+
+Built for the people every other tool prices out: kids with no credit
+card, 15-year-old laptops, data sold by the megabyte. Free forever, by
+design, not as a trial.
+Why, with the numbers: [PHILOSOPHY.md](https://github.com/gorillanobakaa-dot/Gorilla.Opencode/blob/main/PHILOSOPHY.md)
+
+<!-- /WHO-THIS-IS-FOR -->
+
 <img src="debian.gorilla.png" width="800" alt="Gorilla Project Logo">
 
 ## Section A, For the Layman (Simple Talk)
